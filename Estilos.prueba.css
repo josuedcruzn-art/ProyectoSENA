@@ -1,0 +1,269 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+:root{
+    --azul:#0f172a;
+    --celeste:#00b4ff;
+    --celeste-hover:#0088cc;
+    --fondo:#f4f4f4;
+    --blanco:#ffffff;
+    --gris:#555;
+}
+
+body{
+    background:var(--fondo);
+    color:#333;
+}
+
+/*================ NAVBAR ================*/
+
+.navegacion{
+    background:var(--azul);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    padding:15px 30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo img{
+    border-radius:50%;
+}
+
+.nav-title{
+    color:white;
+    font-size:32px;
+}
+
+.nav-menu{
+    list-style:none;
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.nav-menu a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-menu a:hover{
+    color:var(--celeste);
+}
+
+.iniciar{
+    background:var(--celeste);
+    padding:10px 18px;
+    border-radius:25px;
+}
+
+.iniciar:hover{
+    background:var(--celeste-hover);
+    color:white;
+}
+
+/*================ HERO ================*/
+
+.hero{
+    padding:100px 20px;
+    background:linear-gradient(135deg,var(--azul),#1e3a5f);
+    color:white;
+}
+
+.hero-content{
+    max-width:1100px;
+    margin:auto;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:700px;
+    margin-bottom:40px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn{
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.primary{
+    background:var(--celeste);
+    color:white;
+}
+
+.primary:hover{
+    background:var(--celeste-hover);
+}
+
+.dos{
+    border:2px solid white;
+    color:white;
+}
+
+.dos:hover{
+    background:white;
+    color:var(--azul);
+}
+
+/*================ PROYECTOS ================*/
+
+.projects{
+    max-width:1200px;
+    margin:70px auto;
+    padding:20px;
+}
+
+.projects h2{
+    text-align:center;
+    font-size:40px;
+    color:var(--azul);
+    margin-bottom:50px;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    padding:25px;
+    transition:1.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+.project-image{
+    width:100%;
+    height:180px;
+    background:linear-gradient(135deg,var(--celeste),var(--azul));
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.project-card h3{
+    color:var(--azul);
+    margin-bottom:10px;
+}
+
+.project-card p{
+    color:var(--gris);
+    margin-bottom:20px;
+}
+
+.project-card a{
+    text-decoration:none;
+    color:var(--celeste);
+    font-weight:bold;
+}
+
+.project-card a:hover{
+    color:var(--celeste-hover);
+}
+
+/*================ FOOTER ================*/
+
+.footer{
+    background:var(--azul);
+    color:white;
+    padding:30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.socials{
+    display:flex;
+    gap:20px;
+}
+
+.socials a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.socials a:hover{
+    color:var(--celeste);
+}
+
+/*================ BOTON MENU ================*/
+
+.menu-toggle{
+    display:none;
+    flex-direction:column;
+    background:none;
+    border:none;
+    cursor:pointer;
+}
+
+.menu-toggle span{
+    width:28px;
+    height:3px;
+    background:white;
+    margin:4px 0;
+}
+
+/*================ RESPONSIVE ================*/
+
+@media(max-width:768px){
+
+    .nav-container{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-menu{
+        flex-direction:column;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .footer{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+    .socials{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}

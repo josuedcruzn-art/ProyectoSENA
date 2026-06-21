@@ -1,0 +1,214 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+:root{
+    --bg: #f8fafc;
+    --text: #0f172a;
+    --muted: #64748b;
+
+    --primary: #3921c0;
+    --primary-hover: #243b8f;
+
+    --border: #e2e8f0;
+
+    --card: #ffffff;
+}
+body{
+
+    background:#f4f4f4;
+
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+
+}
+
+.header{
+
+    background:#0f172a;
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+.header span{
+
+    color:#00b4ff;
+
+}
+.logo{
+    color:var(--primary);
+    text-decoration:none;
+}
+.contacto{
+
+    flex:1;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.contacto h2{
+
+    font-size:42px;
+    color:#0f172a;
+
+    margin-bottom:20px;
+
+}
+
+.contacto p{
+
+    max-width:600px;
+
+    color:#555;
+
+    font-size:18px;
+
+    margin-bottom:50px;
+
+}
+
+.redes{
+
+    display:flex;
+
+    gap:35px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.icono{
+
+    width:90px;
+    height:90px;
+
+    border-radius:100%;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:42px;
+
+    color:#0f172a;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+
+
+}
+
+.icono:hover{
+
+    transform:translateY(-8px) scale(1.05);
+
+    background:#00b4ff;
+
+    color:white;
+
+}
+.icono_instagram{
+    border-radius: 100%;
+    overflow: hidden;       
+    width: 100px;          
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .3s;
+}
+.icono_instagram img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       /* llena el círculo sin deformarse */
+    display: block;
+}
+.icono_whatsapp{
+    border-radius: 100%;
+    overflow: hidden;       
+    width: 100px;          
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .3s;
+}
+.icono_facebook{
+    border-radius: 100%;
+    overflow: hidden;       
+    width: 100px;          
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .3s;
+}
+.icono_gmail{
+    border-radius: 100%;
+    overflow: hidden;       
+    width: 100px;          
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .3s;
+}
+
+.iconos{
+    width:100%;
+}
+footer{
+
+    background:#0f172a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+@media(max-width:768px){
+
+    .contacto h2{
+
+        font-size:32px;
+
+    }
+
+    .icono{
+
+        width:75px;
+        height:75px;
+
+        font-size:34px;
+
+    }
+
+}

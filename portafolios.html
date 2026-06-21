@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio — VITRA_{DEV}</title>
+    <link rel="stylesheet" href="portafolio.prueba.css">
+</head>
+<body>
+
+    <!-- ================ NAVBAR ================ -->
+    <header class="navegacion">
+        <nav class="navbar">
+            <div class="nav-container">
+
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="logo.png" alt="VITRA DEV Logo" width="50px">
+                    </a>
+                </div>
+
+                <span class="nav-title">VITRA_{DEV}</span>
+
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="portafolios.html">Portafolio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contractenos.html">Contáctenos</a></li>
+                    <li><a class="iniciar" href="login.html">Iniciar sesión</a></li>
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================ HERO ================ -->
+    <section class="hero-portafolio">
+        <span class="badge">Portafolio</span>
+        <h1>Nuestros proyectos</h1>
+        <p>Soluciones digitales diseñadas con propósito, tecnología y creatividad. Cada proyecto refleja nuestro compromiso con la calidad.</p>
+    </section>
+
+    <!-- ================ FILTROS ================ -->
+    <div class="filtros">
+        <button class="filtro-btn active" data-filtro="todos">Todos</button>
+        <button class="filtro-btn" data-filtro="web">Web</button>
+        <button class="filtro-btn" data-filtro="mobile">Mobile</button>
+        <button class="filtro-btn" data-filtro="backend">Backend</button>
+        <button class="filtro-btn" data-filtro="uiux">UI / UX</button>
+    </div>
+
+    <!-- ================ PROYECTOS ================ -->
+    <section class="seccion-proyectos">
+        <h2 class="seccion-titulo">Proyectos recientes</h2>
+        <div class="seccion-linea"></div>
+
+        <div class="grid-proyectos">
+
+            <!-- Tarjeta 1 -->
+            <article class="proyecto-card" data-categoria="web">
+                <div class="card-img">
+                    <!-- Reemplaza con: <img src="img/proyecto1.jpg" alt="E-commerce Pro"> -->
+                    <div class="card-img-accent"></div>
+                </div>
+                <div class="card-body">
+                    <p class="card-tag">Web</p>
+                    <h3 class="card-titulo">E-commerce Pro</h3>
+                    <p class="card-desc">Plataforma de ventas online con carrito, pasarela de pagos y panel de administración completo.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-pill">React</span>
+                    <span class="tech-pill">Node.js</span>
+                    <span class="tech-pill">MySQL</span>
+                    <a class="card-link" href="#" target="_blank">Ver proyecto ↗</a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 2 -->
+            <article class="proyecto-card" data-categoria="mobile">
+                <div class="card-img">
+                    <div class="card-img-accent"></div>
+                </div>
+                <div class="card-body">
+                    <p class="card-tag">Mobile</p>
+                    <h3 class="card-titulo">App de finanzas</h3>
+                    <p class="card-desc">Aplicación móvil para control de gastos, ingresos y metas de ahorro personales.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-pill">Flutter</span>
+                    <span class="tech-pill">Firebase</span>
+                    <a class="card-link" href="#" target="_blank">Ver proyecto ↗</a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 3 -->
+            <article class="proyecto-card" data-categoria="backend">
+                <div class="card-img">
+                    <div class="card-img-accent"></div>
+                </div>
+                <div class="card-body">
+                    <p class="card-tag">Backend</p>
+                    <h3 class="card-titulo">Dashboard Analytics</h3>
+                    <p class="card-desc">Panel de métricas en tiempo real con gráficas interactivas y exportación de reportes.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-pill">Python</span>
+                    <span class="tech-pill">PostgreSQL</span>
+                    <a class="card-link" href="#" target="_blank">Ver proyecto ↗</a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 4 -->
+            <article class="proyecto-card" data-categoria="uiux">
+                <div class="card-img">
+                    <div class="card-img-accent"></div>
+                </div>
+                <div class="card-body">
+                    <p class="card-tag">UI / UX</p>
+                    <h3 class="card-titulo">Rediseño corporativo</h3>
+                    <p class="card-desc">Diseño de identidad visual y sistema de componentes reutilizables para empresa B2B.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-pill">Figma</span>
+                    <span class="tech-pill">CSS</span>
+                    <a class="card-link" href="#" target="_blank">Ver proyecto ↗</a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 5 -->
+            <article class="proyecto-card" data-categoria="web">
+                <div class="card-img">
+                    <div class="card-img-accent"></div>
+                </div>
+                <div class="card-body">
+                    <p class="card-tag">Web</p>
+                    <h3 class="card-titulo">App de delivery</h3>
+                    <p class="card-desc">Sistema de pedidos con rastreo en mapa, notificaciones push y estados en tiempo real.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-pill">Vue.js</span>
+                    <span class="tech-pill">Maps API</span>
+                    <a class="card-link" href="#" target="_blank">Ver proyecto ↗</a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 6 -->
+            <article class="proyecto-card" data-categoria="backend">
+                <div class="card-img">
+                    <div class="card-img-accent"></div>
+                </div>
+                <div class="card-body">
+                    <p class="card-tag">Backend</p>
+                    <h3 class="card-titulo">Auth Service API</h3>
+                    <p class="card-desc">Microservicio de autenticación con JWT, OAuth2 y gestión avanzada de roles y permisos.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-pill">Express</span>
+                    <span class="tech-pill">MongoDB</span>
+                    <a class="card-link" href="#" target="_blank">Ver proyecto ↗</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ================ PROYECTO DESTACADO ================ -->
+    <section class="seccion-destacado">
+        <div class="destacado-inner">
+            <h2 class="seccion-titulo-blanco">Proyecto destacado</h2>
+            <div class="seccion-linea"></div>
+
+            <div class="destacado-card">
+                <div class="destacado-img">
+                    <!-- Reemplaza con: <img src="img/destacado.jpg" alt="SaaS Educativo"> -->
+                    <div class="destacado-barra"></div>
+                </div>
+                <div class="destacado-body">
+                    <span class="destacado-badge">Caso de éxito</span>
+                    <h3>SaaS de gestión educativa</h3>
+                    <p>
+                        Plataforma completa para instituciones educativas: matriculación, registro de calificaciones,
+                        comunicados institucionales y portal dedicado para padres de familia.
+                        Integrada con pagos en línea, reportes académicos y notificaciones automáticas.
+                    </p>
+                    <div class="destacado-pills">
+                        <span class="destacado-pill">Next.js</span>
+                        <span class="destacado-pill">NestJS</span>
+                        <span class="destacado-pill">MySQL</span>
+                        <span class="destacado-pill">AWS</span>
+                        <span class="destacado-pill">Stripe</span>
+                    </div>
+                    <a class="btn-ver" href="#">Ver caso completo ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================ ESTADÍSTICAS ================ -->
+    <section class="seccion-stats">
+        <h2 class="seccion-titulo">En números</h2>
+        <div class="seccion-linea"></div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">📁</div>
+                <div class="stat-num">32<span>+</span></div>
+                <p class="stat-label">Proyectos entregados</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-num">1<span>+</span></div>
+                <p class="stat-label">Clientes satisfechos</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⏱️</div>
+                <div class="stat-num">5<span>+</span></div>
+                <p class="stat-label">Años de experiencia</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⭐</div>
+                <div class="stat-num">4.9<span>/5</span></div>
+                <p class="stat-label">Calificación promedio</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================ FOOTER ================ -->
+    <footer style="background: var(--azul); color: #94a3b8; text-align: center; padding: 30px; font-size: 13px;">
+        <p>&copy; 2025 <strong style="color: var(--celeste);">VITRA_{DEV}</strong> — Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="portafolio.js"></script>
+
+</body>
+</html>

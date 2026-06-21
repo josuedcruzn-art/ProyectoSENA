@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.prueba.css">
+</head>
+<body>
+<header class="navegacion">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <figure>
+                    <img src="logo.png" alt="" width="80px" href="index.html">
+                    
+                </figure>
+            </div> 
+            <h1 class="nav-title">VITRA_{DEV}</h1>
+
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="portafolios.html">Portafolio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contractenos.html">Contactenos</a></li>
+                <li><a class="iniciar" href="login.html">Iniciar Sesion</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+    <div class="container">
+        <div class="slider" id="slider">
+
+
+            <div class="formu login">
+                <form action="inicio.php" method="POST">
+                    <h2>Acceder</h2>
+                    <input type="email"    name="correo"   placeholder="Correo electrónico">
+                    <input type="password" name="password" placeholder="Contraseña">
+                    <button type="submit">Iniciar sesión</button>
+                    <p>¿No tienes una cuenta?
+                        <span id="goSignup">Regístrate aquí</span>
+                    </p>
+                </form>
+            </div>
+
+
+            <div class="formu signup">
+                <form action="registro.php" method="POST">
+                    <h2>Registrarse</h2>
+                    <input type="text"     name="nombre"   placeholder="Nombre completo">
+                    <input type="email"    name="correo"   placeholder="Correo electrónico">
+                    <input type="password" name="password" placeholder="Contraseña">
+                    <button type="submit">Crear cuenta</button>
+                    <p>¿Ya tienes una cuenta?
+                        <span id="goLogin">Inicia sesión aquí</span>
+                    </p>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+<script src="login.js"></script>
+</body>
+</html>

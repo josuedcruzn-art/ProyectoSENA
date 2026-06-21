@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+/*Variables*/
+:root{
+--bg: #f4f4f4; 
+--text: #333333; 
+--muted: #555555; 
+--primary: #00b4ff; 
+--primary-hover: #0088cc; 
+--border: #d6e4f0; 
+--card: #ffffff; 
+--secondary: #0f172a; 
+--light-blue: #eef8ff;
+}
+
+/*body*/
+body{
+    background-color: var(--bg);
+    color: var(--text);
+
+    line-height: 1.6;
+}
+
+/*container spacing*/
+section{
+    padding: 88px 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/*header*/
+.header{
+    background: white;
+    border-bottom: 1px solid var(--border);
+
+    position: sticky;
+    top: 0;
+
+    z-index: 10;
+}
+
+/*navbar*/
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    max-width: 1100px;
+    margin: 0 auto;
+
+    padding: 18px 24px;    
+}
+
+.logo{
+    font-weight: 700;
+    font-size: 18px;
+    text-decoration:none;
+    color: var(--text);
+
+}
+
+.logo span{
+    color: var(--primary);
+}
+
+/*menu*/
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+.iniciar{
+    justify-content: left ;
+     color: var(--text);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.menu a{
+    color: var(--text);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.menu a:hover{
+    color: var(--text);
+}
+
+
+.contenido-extra {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.contenido-extra.abierto {
+    max-height: 1000px;
+}
+
+
+
+.footer{
+    border-top: 1px solid var(--border);
+    padding: 30px 24px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.socials{
+    display: flex;
+    gap: 16px;
+}
+
+.socials a{
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.socials a:hover{
+    color: var(--text);
+}
+
+/*responsive*/
+@media (max-width: 768px){
+    .menu {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+
+

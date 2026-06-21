@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial, sans-serif;
+}
+
+body{
+    background: #fff;
+    color: #111;
+}
+
+/* header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #333;
+    background-color: #000;
+}
+
+.menu-toggle{
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.menu-toggle span{
+    width: 25px;
+    height: 3px;
+    background-color: #ffff;
+    display: block;
+}
+
+.nav-menu{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a{
+    color: #ffff;
+    text-decoration: none;
+    padding: 0.5rem;
+}
+
+
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #000;
+    color: #d4af37;
+
+}
+
+.logo img{
+    height: 50px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+    background-color: black;
+}
+
+nav a:hover{
+    color: #d4af37;
+}
+
+/* hero */
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+} 
+
+.hero span{
+    color: #d4af37;
+}
+
+.hero p{
+    margin: 20px 0;
+    color: #ccc;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background: #d4af37;
+    border: none;
+    color: black;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* servicios */
+
+.servicios{
+    padding: 60px 20px;
+    background: #111;
+    text-align: center;
+    color: #d4af37
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    color: #000;
+
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    border: 1px solid #333;
+}
+
+.card h3{
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+/* clientes */
+.clientes{
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #111;
+    color: #fff;
+}
+
+#clientes button{
+    padding: 12px 25px;
+    background: #d4af37;
+    border: none;
+    color: black;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* nosotros */
+
+.nosotros{
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fff;
+    color: #000;
+}
+/* contacto */
+
+.contacto{
+    padding: 60px 20px;
+    background: #111;
+    text-align: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, texttarea{
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #333;
+    background: #000;
+    color: white;
+} 
+
+button {
+    padding: 12px;
+    background: #d4af37;
+    border: none;
+    cursor: pointer;
+}
+
+/* footer*/
+
+footer{
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid white;
+    color: #111;
+    background-color: #d4af37;
+}
